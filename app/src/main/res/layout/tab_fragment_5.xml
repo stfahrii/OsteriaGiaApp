@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8F0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <!-- Foto Profil -->
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/pari"
+            android:scaleType="centerCrop"
+            android:background="@drawable/oster"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Nama & Email -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fahryhs"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#4E342E"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="fahrihasan891@gmail.com"
+            android:textSize="14sp"
+            android:textColor="#6D4C41"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Progress Loyalty -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Progress Loyalty: 7/10 pesanan"
+            android:textSize="14sp"
+            android:textColor="#333"
+            android:layout_marginTop="6dp"/>
+        <ProgressBar
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:progress="70"
+            android:max="100"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:progressTint="#8BC34A"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Edit Profil -->
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edit Profil"
+            android:backgroundTint="#8BC34A"
+            android:textColor="#fff"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Preferensi -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pengaturan"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp"/>
+
+        <Switch
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notifikasi Promo"
+            android:checked="true"/>
+        <Switch
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Email Newsletter"/>
+        <Switch
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dark Mode"/>
+
+        <!-- Alamat Tersimpan -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Alamat Tersimpan"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏠 Rumah: Jl. Kemang No. 12"
+            android:padding="8dp"
+            android:background="#E0F7FA"
+            android:textSize="14sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💼 Kantor: Jl. Kelapa Gading No. 49"
+            android:padding="8dp"
+            android:background="#E1F5FE"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Metode Pembayaran -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Metode Pembayaran"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💳 Kartu Debit - BCA ****1234"
+            android:padding="8dp"
+            android:background="#FFF3E0"
+            android:textSize="14sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📱 E-Wallet - GoPay"
+            android:padding="8dp"
+            android:background="#FFECB3"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Riwayat Pesanan -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Riwayat Pesanan"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🍝 Pasta Carbonara - 2 Maret 2025"
+                android:padding="8dp"
+                android:background="#FFF3E0"
+                android:textSize="14sp"/>
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pesan Lagi"
+                android:backgroundTint="#8BC34A"
+                android:textColor="#FFF"
+                android:layout_marginBottom="8dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🍕 Pizza Bianca - 25 Feb 2025"
+                android:padding="8dp"
+                android:background="#FFECB3"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"/>
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pesan Lagi"
+                android:backgroundTint="#8BC34A"
+                android:textColor="#FFF"/>
+        </LinearLayout>
+
+        <!-- Rating -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rating Aplikasi"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"/>
+        <RatingBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:rating="4"
+            android:stepSize="1.0"/>
+
+        <!-- Help & About -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Help dan Support"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333"
+            android:layout_marginTop="20dp"/>
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hubungi Kami"
+            android:backgroundTint="#03A9F4"
+            android:textColor="#FFF"
+            android:layout_marginTop="6dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Versi Aplikasi 1.0.0"
+            android:textSize="12sp"
+            android:textColor="#777"
+            android:gravity="center"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Logout -->
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:backgroundTint="#FF6B6B"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="24dp"/>
+    </LinearLayout>
+</ScrollView>

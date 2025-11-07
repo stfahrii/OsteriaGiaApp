@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8F0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Banner Promo Utama -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:background="@drawable/pizi"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+        </LinearLayout>
+
+        <!-- Judul -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Promo dan Event"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#4E342E"
+            android:gravity="center"/>
+
+        <!-- Promo List -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="20dp">
+
+            <!-- Promo 1 -->
+            <LinearLayout
+                android:id="@+id/promo1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFE0B2"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🍕 Pizza Day (NEW)"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#5D4037"/>
+                <TextView
+                    android:id="@+id/tvPromo1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Diskon 30% untuk semua Pizza setiap Selasa!"
+                    android:textSize="14sp"
+                    android:maxLines="2"
+                    android:ellipsize="end"/>
+                <Button
+                    android:id="@+id/btnPromo1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ambil Promo"
+                    android:layout_marginTop="6dp"
+                    android:backgroundTint="#FF7043"
+                    android:textColor="#FFFFFF"/>
+            </LinearLayout>
+
+            <!-- Promo 2 -->
+            <LinearLayout
+                android:id="@+id/promo2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#DCEDC8"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎶 Live Music Friday"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#33691E"/>
+                <TextView
+                    android:id="@+id/tvPromo2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nikmati suasana dengan musik jazz setiap Jumat malam."
+                    android:textSize="14sp"
+                    android:maxLines="2"
+                    android:ellipsize="end"/>
+                <Button
+                    android:id="@+id/btnPromo2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ingatkan Saya"
+                    android:layout_marginTop="6dp"
+                    android:backgroundTint="#4CAF50"
+                    android:textColor="#FFFFFF"/>
+            </LinearLayout>
+
+            <!-- Promo 3 -->
+            <LinearLayout
+                android:id="@+id/promo3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFCDD2"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎂 Birthday Special"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#B71C1C"/>
+                <TextView
+                    android:id="@+id/tvPromo3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Gratis Tiramisu untuk Anda di hari ulang tahun!"
+                    android:textSize="14sp"/>
+                <Button
+                    android:id="@+id/btnPromo3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ambil Voucher"
+                    android:layout_marginTop="6dp"
+                    android:backgroundTint="#E53935"
+                    android:textColor="#FFFFFF"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
