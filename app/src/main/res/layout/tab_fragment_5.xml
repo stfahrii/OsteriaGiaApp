@@ -20,18 +20,22 @@
             android:background="@drawable/oster"
             android:layout_marginBottom="12dp"/>
 
-        <!-- Nama & Email -->
+        <!-- Nama User dari SharedPreferences -->
         <TextView
+            android:id="@+id/txtNamaUser"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Fahryhs"
+            android:text="Nama User"
             android:textSize="20sp"
             android:textStyle="bold"
             android:textColor="#4E342E"/>
+
+        <!-- Email User dari SharedPreferences -->
         <TextView
+            android:id="@+id/txtEmailUser"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="fahrihasan891@gmail.com"
+            android:text="email@gmail.com"
             android:textSize="14sp"
             android:textColor="#6D4C41"
             android:layout_marginBottom="8dp"/>
@@ -44,25 +48,26 @@
             android:textSize="14sp"
             android:textColor="#333"
             android:layout_marginTop="6dp"/>
+
         <ProgressBar
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:progress="70"
-            android:max="100"
             style="?android:attr/progressBarStyleHorizontal"
-            android:progressTint="#8BC34A"
+            android:max="100"
+            android:progress="70"
             android:layout_marginBottom="20dp"/>
 
         <!-- Edit Profil -->
         <Button
+            android:id="@+id/btnEditProfil"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Edit Profil"
             android:backgroundTint="#8BC34A"
-            android:textColor="#fff"
+            android:textColor="#FFFFFF"
             android:layout_marginBottom="20dp"/>
 
-        <!-- Preferensi -->
+        <!-- Pengaturan -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -77,16 +82,18 @@
             android:layout_height="wrap_content"
             android:text="Notifikasi Promo"
             android:checked="true"/>
+
         <Switch
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Email Newsletter"/>
+
         <Switch
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Dark Mode"/>
 
-        <!-- Alamat Tersimpan -->
+        <!-- Alamat -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -96,6 +103,7 @@
             android:textColor="#333"
             android:layout_marginTop="20dp"
             android:layout_marginBottom="8dp"/>
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -103,6 +111,7 @@
             android:padding="8dp"
             android:background="#E0F7FA"
             android:textSize="14sp"/>
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -122,6 +131,7 @@
             android:textColor="#333"
             android:layout_marginTop="20dp"
             android:layout_marginBottom="8dp"/>
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -129,6 +139,7 @@
             android:padding="8dp"
             android:background="#FFF3E0"
             android:textSize="14sp"/>
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -148,38 +159,40 @@
             android:textColor="#333"
             android:layout_marginTop="20dp"
             android:layout_marginBottom="8dp"/>
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
+
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="🍝 Pasta Carbonara - 2 Maret 2025"
                 android:padding="8dp"
-                android:background="#FFF3E0"
-                android:textSize="14sp"/>
+                android:background="#FFF3E0"/>
+
             <Button
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Pesan Lagi"
                 android:backgroundTint="#8BC34A"
-                android:textColor="#FFF"
-                android:layout_marginBottom="8dp"/>
+                android:textColor="#FFFFFF"/>
+
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="🍕 Pizza Bianca - 25 Feb 2025"
                 android:padding="8dp"
                 android:background="#FFECB3"
-                android:textSize="14sp"
                 android:layout_marginTop="8dp"/>
+
             <Button
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Pesan Lagi"
                 android:backgroundTint="#8BC34A"
-                android:textColor="#FFF"/>
+                android:textColor="#FFFFFF"/>
         </LinearLayout>
 
         <!-- Rating -->
@@ -192,6 +205,7 @@
             android:textColor="#333"
             android:layout_marginTop="20dp"
             android:layout_marginBottom="8dp"/>
+
         <RatingBar
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -199,7 +213,7 @@
             android:rating="4"
             android:stepSize="1.0"/>
 
-        <!-- Help & About -->
+        <!-- Support -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -208,29 +222,34 @@
             android:textStyle="bold"
             android:textColor="#333"
             android:layout_marginTop="20dp"/>
+
         <Button
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Hubungi Kami"
             android:backgroundTint="#03A9F4"
-            android:textColor="#FFF"
+            android:textColor="#FFFFFF"
             android:layout_marginTop="6dp"/>
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Versi Aplikasi 1.0.0"
             android:textSize="12sp"
-            android:textColor="#777"
+            android:textColor="#777777"
             android:gravity="center"
             android:layout_marginTop="12dp"/>
 
         <!-- Logout -->
         <Button
+            android:id="@+id/btnLogout"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Logout"
             android:backgroundTint="#FF6B6B"
             android:textColor="#FFFFFF"
             android:layout_marginTop="24dp"/>
+
     </LinearLayout>
+
 </ScrollView>
